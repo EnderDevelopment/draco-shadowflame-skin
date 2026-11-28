@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+    <!-- Head -->
+    <rect x="0" y="0" width="16" height="16" fill="#1a1a1a"/>
+    <rect x="16" y="0" width="16" height="16" fill="#ff4500"/>
+    <rect x="8" y="0" width="1" height="16" fill="#ffd700"/>
+    <rect x="24" y="0" width="1" height="16" fill="#ffd700"/>
+    
+    <!-- Horns -->
+    <path d="M 8 0 L 7 2 L 6 0" fill="#ffd700"/>
+    <path d="M 24 0 L 23 2 L 22 0" fill="#ffd700"/>
+    
+    <!-- Eyes -->
+    <rect x="4" y="4" width="4" height="4" fill="#ffd700"/>
+    <rect x="20" y="4" width="4" height="4" fill="#000000"/>
+    <rect x="22" y="6" width="2" height="2" fill="#dc143c"/>
+    
+    <!-- Body -->
+    <rect x="16" y="16" width="32" height="48" fill="#1a1a1a"/>
+    <rect x="48" y="16" width="16" height="48" fill="#ff4500"/>
+    <rect x="32" y="16" width="1" height="48" fill="#ffd700"/>
+    
+    <!-- Arms -->
+    <rect x="0" y="16" width="16" height="16" fill="#1a1a1a"/>
+    <rect x="48" y="16" width="16" height="16" fill="#ff4500"/>
+    <rect x="16" y="16" width="1" height="16" fill="#ffd700"/>
+    <rect x="48" y="16" width="1" height="16" fill="#ffd700"/>
+    
+    <!-- Legs -->
+    <rect x="16" y="48" width="16" height="16" fill="#1a1a1a"/>
+    <rect x="48" y="48" width="16" height="16" fill="#ff4500"/>
+    <rect x="32" y="48" width="1" height="16" fill="#ffd700"/>
+    
+    <!-- DRACO Text -->
+    <text x="24" y="32" font-family="Arial" font-size="8" fill="#ff4500">D</text>
+    <text x="24" y="40" font-family="Arial" font-size="8" fill="#ff4500">R</text>
+    <text x="24" y="48" font-family="Arial" font-size="8" fill="#ff4500">A</text>
+    <text x="24" y="56" font-family="Arial" font-size="8" fill="#ff4500">C</text>
+    <text x="24" y="64" font-family="Arial" font-size="8" fill="#ff4500">O</text>
+    
+    <!-- Flame Wisps -->
+    <path d="M 28 32 L 26 34 L 28 36" fill="#ff4500"/>
+    <path d="M 28 40 L 26 42 L 28 44" fill="#ff4500"/>
+    <path d="M 28 48 L 26 50 L 28 52" fill="#ff4500"/>
+    <path d="M 28 56 L 26 58 L 28 60" fill="#ff4500"/>
+    <path d="M 28 64 L 26 66 L 28 68" fill="#ff4500"/>
+</svg>
